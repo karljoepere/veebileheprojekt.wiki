@@ -1,5 +1,3 @@
-# Veebilehe projekti "Bookflix" wiki
-
 ### Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Meie veebileht kuvab külastajale kümme parima hinnanguga filmid ja raamatud, mis on ilmunud viimase viie aasta jooksul. Valiku filmide või raamatute edetabeli vahel saab külastaja teha pealehel. Lisaks on pealehel kuvatud veel lehte tutvustav info ning lingid sarnastele lehekülgedele, kus kajastatakse viimase aja parimaid filme ja raamatuid.
 Nii filmide kui ka raamatute vahelehel kuvatakse parimad teosed TOP10 formaadis, järjestades need 10-st 1-ni. Lisaks on iga teose juures selle põhiinfo (nimi, autor/režissöör, žanr jne), koondhinne erinevate kriitikalehekülgede antud hinnetest, lühikirjeldus ning filmi treiler või pilt raamatu kaantest.\
