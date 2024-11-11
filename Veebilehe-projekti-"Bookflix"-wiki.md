@@ -1,6 +1,7 @@
 ### Mida veebileht tutvustab või mis on selle lehe eesmärk?
-Meie veebileht kuvab külastajale kümme parima hinnanguga filmid ja raamatud, mis on ilmunud viimase viie aasta jooksul. Valiku filmide või raamatute edetabeli vahel saab külastaja teha pealehel. Lisaks on pealehel kuvatud veel lehte tutvustav info ning lingid sarnastele lehekülgedele, kus kajastatakse viimase aja parimaid filme ja raamatuid.
-Nii filmide kui ka raamatute vahelehel kuvatakse parimad teosed TOP10 formaadis, järjestades need 10-st 1-ni. Lisaks on iga teose juures selle põhiinfo (nimi, autor/režissöör, žanr jne), koondhinne erinevate kriitikalehekülgede antud hinnetest, lühikirjeldus ning filmi treiler või pilt raamatu kaantest.\
+Meie veebileht tutvustab külastajale parimate hinnangutega filme ja raamatuid, mis on ilmunud viimastel aastatel. Valiku filmide või raamatute edetabeli vahel saab külastaja teha pealehel. Lisaks on pealehel kuvatud veel lehte tutvustav info, lingid erinevatele kriitikalehekülgedele ning kiired filmi- ja raamatusoovitused külastajale.\
+Nii filmide kui ka raamatute vahelehel kuvatakse parimad teosed TOP10 formaadis, järjestades need 10-st 1-ni. Lisaks on iga teose juures selle põhiinfo (nimi, autor/režissöör, žanr jne), koondhinne erinevate kriitikalehekülgede antud hinnetest, lühikirjeldus ning filmi treiler või pilt raamatu kaantest.
+
 Selle lehe eesmärk on külastajale pakkuda kiiret ülevaadet viimase aja parimatest filmi- ja kirjandusteostest.
 
 ### Kes on tiimiliikmed?
